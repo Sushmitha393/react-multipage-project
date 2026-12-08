@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+ 
+}
+.text{
+  text-align: center;
+  padding: 40px;
+  background-color: black;
+  h1{
+    font-size: 80px;
+    color: white;
+  }
+}
+
+.clock {
+    height: 70vh;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+
+  .c {
+    background-color: white;
+    color:black;
+     position: relative;
+    top: -90px;
+    height: 30vh;
+    border: 2px solid black;
+
+    outline: 2px solid white;
+   outline-offset: 10px;
+   box-shadow: 6px 6px 6px gray;
+    border-radius: 50%;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    h1 {
+      text-align: center;
+      font-family: "Times New Roman", Times, serif;
+      text-transform: capitalize;
+    }
+  }
+}
